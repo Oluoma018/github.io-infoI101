@@ -1,0 +1,21 @@
+body {
+  background-color: pink;
+  font-family: Arial, sans-serif;
+  color: seagreen;
+  margin: 2px;
+  padding: 25px;
+}
+
+.my-work {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.work-card {
+  background-color: lightyellow;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 28px rgba(0, 0, 0, 0.08);
+}
